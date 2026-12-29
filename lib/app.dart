@@ -1,10 +1,10 @@
+import 'package:material_ui/material_ui.dart';
 
-import 'package:flutter/material.dart';
-import 'pages/splash_screen.dart';
-import 'pages/onboarding_page.dart';
-import 'pages/login_page.dart';
-import 'pages/signup_page.dart';
 import 'pages/dashboard_page.dart';
+import 'pages/login_page.dart';
+import 'pages/onboarding_page.dart';
+import 'pages/signup_page.dart';
+import 'pages/splash_screen.dart';
 
 class GharKhojApp extends StatelessWidget {
   const GharKhojApp({super.key});
@@ -15,10 +15,9 @@ class GharKhojApp extends StatelessWidget {
       debugShowCheckedModeBanner: false,
       title: 'GharKhoj',
       theme: ThemeData(
+        fontFamily: 'Poppins',
         primaryColor: const Color(0xFF16866A),
-        colorScheme: ColorScheme.fromSeed(
-          seedColor: const Color(0xFF16866A),
-        ),
+        colorScheme: ColorScheme.fromSeed(seedColor: const Color(0xFF16866A)),
         useMaterial3: true,
       ),
       initialRoute: '/',
